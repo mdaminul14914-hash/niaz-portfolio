@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Niaz Ahmed Foysal | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+    body { background: linear-gradient(135deg,#74ebd5,#acb6e5); min-height:100vh; display:flex; justify-content:center; align-items:center; padding:20px;}
+    .card { background:#fff; border-radius:25px; padding:50px 40px; width:100%; max-width:700px; text-align:center; box-shadow:0 15px 40px rgba(0,0,0,0.2); animation:fadeIn 1.5s ease forwards;}
+    @keyframes fadeIn {0% {opacity:0; transform:translateY(30px);} 100% {opacity:1; transform:translateY(0);}}
+    .card img {width:160px; height:160px; border-radius:50%; border:4px solid #0078ff; margin-bottom:20px; object-fit:cover; transition: transform 0.3s ease, box-shadow 0.3s ease;}
+    .card img:hover { transform:scale(1.1) rotate(5deg); box-shadow:0 10px 30px rgba(0,0,0,0.3);}
+    h1 { font-size:36px; color:#0078ff; margin-bottom:5px; animation:namePulse 2s infinite;}
+    @keyframes namePulse {0%,100%{transform:scale(1);} 50%{transform:scale(1.05);}}
+    h2 { font-size:18px; color:#555; margin-bottom:25px;}
+    p { font-size:16px; line-height:1.8; color:#333; margin-bottom:30px;}
+    .skills {margin-bottom:30px;}
+    .skills span {display:inline-block; background:#0078ff; color:#fff; padding:8px 16px; border-radius:25px; margin:5px; transition:0.3s; cursor:default;}
+    .skills span:hover {background:#0056b3; transform:scale(1.1);}
+    .links a {display:inline-block; text-decoration:none; color:#0078ff; font-weight:bold; margin:10px 15px; font-size:16px; padding:8px 20px; border:2px solid #0078ff; border-radius:25px; transition:0.3s;}
+    .links a:hover { color:#fff; background:#0078ff; box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+    .contact { margin-top:35px; font-size:16px; color:#333;}
+    .contact a { color:#0078ff; text-decoration:none; font-weight:bold;}
+    .contact a:hover { text-decoration:underline;}
+    @media(max-width:768px){ .card{padding:40px 25px;} h1{font-size:28px;} p, .contact{font-size:15px;} .skills span,.links a{padding:6px 12px;font-size:14px;} }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://i.ibb.co/5hKT39dN/your-image.jpg" alt="Profile Photo">
+    <h1>Niaz Ahmed Foysal</h1>
+    <h2>Computer Engineering Student</h2>
+    <p>I’m a passionate Computer Engineering student who loves exploring technology, coding, and creative problem-solving. My goal is to become a skilled developer and build projects that make life easier and smarter.</p>
+    <div class="skills">
+      <span>Java</span>
+      <span>C Programming</span>
+      <span>HTML & CSS</span>
+      <span>Networking</span>
+      <span>Problem Solving</span>
+    </div>
+    <div class="links">
+      <a href="https://www.facebook.com/share/1BK14L2PQm/" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/foysalahmed713?igsh=MXdvcnhmOTlkMmpnaA==" target="_blank">Instagram</a>
+      <a href="https://www.tiktok.com/@silentboy.....26?_t=ZS-90qieLLFs8L&_r=1" target="_blank">TikTok</a>
+    </div>
+    <div class="contact">📞 Contact: <a href="tel:+8801324068297">01324068297</a></div>
+  </div>
+</body>
+</html>
